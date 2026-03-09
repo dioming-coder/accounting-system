@@ -1,0 +1,20 @@
+### 新增一笔支出（餐饮 50元）
+POST http://localhost:8080/bills/add?category=餐饮&amount=50&type=支出&remark=午饭
+
+### 添加支出（注意 type 必须是"支出"）
+POST http://localhost:8080/bills/add?category=餐饮&amount=100&type=支出&remark=午饭
+
+### 添加收入（注意 type 必须是"收入"）
+POST http://localhost:8080/bills/add?category=工资&amount=5000&type=收入&remark=工资
+
+### 再添加一笔支出
+POST http://localhost:8080/bills/add?category=交通&amount=50&type=支出&remark=地铁
+
+### 删除ID为1的账单
+POST http://localhost:8080/bills/delete/1
+
+### 把ID为1的账单金额改成60元，备注改成"更正"
+POST http://localhost:8080/bills/update/2?amount=60&remark=更正后的金额
+
+### 查询所有账单
+GET http://localhost:8080/bills/list
